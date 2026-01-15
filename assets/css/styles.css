@@ -1,0 +1,88 @@
+body{
+    margin: 0;
+    border: 0;
+    background-color: black;
+    color: white;
+    font-family: "Raleway light", sans-serif;
+    text-align: center;
+    overflow-x: hidden; 
+    
+}
+header h1{
+    font-size: 3rem;
+    margin: 0.5%;
+    
+}
+header img{
+
+    background-repeat: no-repeat;
+    background: transparent;
+    opacity: 1; 
+    width: 100%;
+  
+
+}
+
+.orden{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    
+}
+
+.texto{
+   font-size: 1.2rem;
+   display: flex;
+   flex-direction: column;
+   flex: 1;
+   text-align: left;
+   padding: 80px
+  
+}
+
+.Imagen{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    padding: 100px;
+    gap: 30px;
+   
+}
+
+.contenedor{
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    align-items: center;
+    padding: 100px;
+    background-color: #1E1A13
+ }
+ .flex{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 150px;
+    
+ }
+ .img{
+    width: 25%;
+    display: flex;
+    flex-direction: column-reverse;
+    padding: 70px;
+    justify-content: center;
+
+ }
+ .galeria {
+   width: 100%;
+   display: flex;
+   
+ 
+ }
+ footer{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 10px;
+    background-color: #1E1A13
+ }
